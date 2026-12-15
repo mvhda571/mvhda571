@@ -1,12 +1,12 @@
 <!-- 🌸 Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc8dd,40:ffafcc,75:cdb4db,100:bde0fe&height=230&section=header&text=Sunnatova%20Muslima&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=%E2%9C%BF%20Full-Stack%20Learner%20%E2%80%A2%20Tashkent%20%E2%9C%BF&descSize=18&descAlignY=57" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc8dd,40:ffafcc,75:cdb4db,100:bde0fe&height=230&section=header&text=Sunnatova%20Muslima&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=%E2%9C%BF%20Junior%20Full-Stack%20Developer%20%E2%80%A2%20Tashkent%20%E2%9C%BF&descSize=18&descAlignY=57" width="100%"/>
 </p>
 
 <!-- ✨ Typing animation -->
 <p align="center">
   <a href="https://github.com/mvhda571">
-    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=26&duration=3000&pause=800&color=FF5FA2&center=true&vCenter=true&width=640&lines=Hi+there!+I'm+Muslima+%F0%9F%8C%B8;Frontend+Developer+%F0%9F%92%BB%E2%9C%A8;React+%E2%80%A2+Next.js+%E2%80%A2+Tailwind+%F0%9F%92%96;Node.js+%26+Express+%E2%9C%94%EF%B8%8F+Now+learning+DB+%F0%9F%8C%B1;Coding+with+love+%26+a+cup+of+tea+%F0%9F%8D%B5%F0%9F%8E%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=26&duration=3000&pause=800&color=FF5FA2&center=true&vCenter=true&width=640&lines=Hi+there!+I'm+Muslima+%F0%9F%8C%B8;Junior+Full-Stack+Developer+%F0%9F%92%BB%E2%9C%A8;React+%E2%80%A2+Next.js+%E2%80%A2+Tailwind+%F0%9F%92%96;Node.js+%E2%80%A2+Express+%E2%80%A2+NestJS+%F0%9F%8C%B7;PostgreSQL+%E2%80%A2+MongoDB+%E2%80%A2+Prisma+%F0%9F%8E%80;Now+learning+Supabase+%F0%9F%8C%B1;Coding+with+love+%26+a+cup+of+tea+%F0%9F%8D%B5%F0%9F%8E%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -14,6 +14,7 @@
   <img src="https://komarev.com/ghpvc/?username=mvhda571&color=ff8fc7&style=for-the-badge&label=%F0%9F%92%97+PROFILE+VIEWS" />
   <a href="https://github.com/mvhda571?tab=followers"><img src="https://img.shields.io/github/followers/mvhda571?label=FOLLOWERS&style=for-the-badge&color=cdb4db&labelColor=ffafcc&logo=github&logoColor=white" /></a>
   <a href="https://t.me/mvhda571"><img src="https://img.shields.io/badge/Telegram-mvhda571-ffafcc?style=for-the-badge&logo=telegram&logoColor=white&labelColor=bde0fe" /></a>
+  <a href="https://linkedin.com/in/mvhda571"><img src="https://img.shields.io/badge/LinkedIn-mvhda571-cdb4db?style=for-the-badge&labelColor=ffafcc" /></a>
 </p>
 
 <p align="center">⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆　🌷　⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</p>
@@ -23,14 +24,17 @@
 ```js
 const muslima = {
   location:   "Tashkent, Uzbekistan 🌸",
-  role:       "Frontend Developer & Student 💻",
+  role:       "Junior Full-Stack Developer & Student 💻",
   education: [
     "CoddyCamp IT Academy — Full-Stack (React → Node.js)",
     "Tashkent Publishing & Printing College — IT 🎓",
   ],
-  finished:   ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js",
-               "Tailwind", "Node.js", "Express"],
-  learning:   ["Databases (MongoDB) 🌱"],
+  frontend:   ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind"],
+  backend:    ["Node.js", "Express", "NestJS", "REST APIs", "JWT", "Swagger"],
+  databases:  ["PostgreSQL", "MongoDB", "SQLite", "Prisma", "TypeORM"],
+  testing:    ["Jest", "Vitest", "Supertest"],
+  learning:   ["Supabase 🌱"],
+  openTo:     "junior / internship roles 💌",
   languages:  ["O'zbek 🌸", "English (B2) 🌷", "中文 (HSK 3) 🏮", "Русский 🌼"],
   loves:      ["clean UI", "cute designs", "Telegram bots", "learning new things ✨"],
 };
@@ -47,13 +51,30 @@ const muslima = {
 
 <p align="center">
   <b>🌷 Backend</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=light" />
-  <br/><sub>✨ MongoDB — currently learning ✨</sub>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=light" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/REST_API-ffafcc?style=flat-square" />
+  <img src="https://img.shields.io/badge/JWT-cdb4db?style=flat-square" />
+  <img src="https://img.shields.io/badge/Swagger-bde0fe?style=flat-square&logo=swagger&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>🌼 Databases & ORM</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,prisma,supabase&theme=light" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/TypeORM-ffafcc?style=flat-square&logo=typeorm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mongoose-cdb4db?style=flat-square&logo=mongoose&logoColor=white" />
+  <br/><sub>✨ Supabase — currently learning ✨</sub>
+</p>
+
+<p align="center">
+  <b>🧪 Testing</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=jest,vitest&theme=light" />
 </p>
 
 <p align="center">
   <b>🎀 Tools</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,figma&theme=light" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,vercel,netlify,figma&theme=light" />
 </p>
 
 <p align="center">⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆　🌼　⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</p>
@@ -75,13 +96,46 @@ const muslima = {
     </td>
     <td width="33%" valign="top" align="center">
       <h3>📜 Certificate</h3>
-      <sub>Platform that helps students in Uzbekistan prepare for certification exams.</sub>
+      <sub>Exam-prep platform for students in Uzbekistan — mock exams, flashcards, realtime leaderboard, AI tutor and an admin dashboard.</sub>
       <br/><br/>
       <img src="https://img.shields.io/badge/React-ffafcc?style=flat-square&logo=react&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind-cdb4db?style=flat-square&logo=tailwindcss&logoColor=white" />
-      <img src="https://img.shields.io/badge/Node.js-bde0fe?style=flat-square&logo=node.js&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-cdb4db?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Netlify_Functions-bde0fe?style=flat-square&logo=netlify&logoColor=white" />
       <br/><br/>
+      <a href="https://certificate-demoo.netlify.app"><img src="https://img.shields.io/badge/🌐_Live_demo-ff8fc7?style=for-the-badge" /></a>
       <a href="https://github.com/mvhda571/Certificate-demo"><img src="https://img.shields.io/badge/💻_Code-cdb4db?style=for-the-badge" /></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🛴 Samokat</h3>
+      <sub>Scooter rental API and web app — JWT auth, wallet, QR unlock codes, ride history and a live map.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/NestJS-ffafcc?style=flat-square&logo=nestjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeORM-cdb4db?style=flat-square&logo=typeorm&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-bde0fe?style=flat-square&logo=react&logoColor=white" />
+      <br/><br/>
+      <a href="https://github.com/mvhda571/samokat"><img src="https://img.shields.io/badge/💻_Code-cdb4db?style=for-the-badge" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h3>🎟️ Ticket.uz</h3>
+      <sub>Event ticket-selling platform — events, cart, tickets, user & admin roles, with service unit tests.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/NestJS-ffafcc?style=flat-square&logo=nestjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Prisma-cdb4db?style=flat-square&logo=prisma&logoColor=white" />
+      <img src="https://img.shields.io/badge/Vitest-bde0fe?style=flat-square&logo=vitest&logoColor=white" />
+      <br/><br/>
+      <a href="https://github.com/mvhda571/ticket.uz.nest.js"><img src="https://img.shields.io/badge/💻_Code-cdb4db?style=for-the-badge" /></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>📚 KitobShop</h3>
+      <sub>Books & reviews API — JWT sign-in, validation, admin-only deletion and Swagger docs.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/NestJS-ffafcc?style=flat-square&logo=nestjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeORM-cdb4db?style=flat-square&logo=typeorm&logoColor=white" />
+      <img src="https://img.shields.io/badge/Swagger-bde0fe?style=flat-square&logo=swagger&logoColor=white" />
+      <br/><br/>
+      <a href="https://github.com/mvhda571/lms-hw"><img src="https://img.shields.io/badge/💻_Code-cdb4db?style=for-the-badge" /></a>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🍰 Recipe Finder</h3>
@@ -96,6 +150,10 @@ const muslima = {
     </td>
   </tr>
 </table>
+
+<p align="center">
+  🏆 <b>CoddyCamp Hackathon 2026</b> — team leader for <a href="https://github.com/mvhda571/SafeWay">SafeWay</a> and <a href="https://github.com/mvhda571/DevForge">DevForge</a>
+</p>
 
 <p align="center">⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆　🎀　⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</p>
 

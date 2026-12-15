@@ -118,16 +118,6 @@ const muslima = {
   </tr>
   <tr>
     <td width="33%" valign="top" align="center">
-      <h3>🎟️ Ticket.uz</h3>
-      <sub>Event ticket-selling platform — events, cart, tickets, user & admin roles, with service unit tests.</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/NestJS-ffafcc?style=flat-square&logo=nestjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Prisma-cdb4db?style=flat-square&logo=prisma&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vitest-bde0fe?style=flat-square&logo=vitest&logoColor=white" />
-      <br/><br/>
-      <a href="https://github.com/mvhda571/ticket.uz.nest.js"><img src="https://img.shields.io/badge/💻_Code-cdb4db?style=for-the-badge" /></a>
-    </td>
-    <td width="33%" valign="top" align="center">
       <h3>📚 KitobShop</h3>
       <sub>Books & reviews API — JWT sign-in, validation, admin-only deletion and Swagger docs.</sub>
       <br/><br/>

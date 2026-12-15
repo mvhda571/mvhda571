@@ -128,6 +128,16 @@ const muslima = {
       <a href="https://github.com/mvhda571/lms-hw"><img src="https://img.shields.io/badge/💻_Code-cdb4db?style=for-the-badge" /></a>
     </td>
     <td width="33%" valign="top" align="center">
+      <h3>🎓 DevForge</h3>
+      <sub>AI career-guidance and study-abroad platform for students — hackathon team project, I was the team leader.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/React-ffafcc?style=flat-square&logo=react&logoColor=white" />
+      <img src="https://img.shields.io/badge/Express-cdb4db?style=flat-square&logo=express&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-bde0fe?style=flat-square&logo=mongodb&logoColor=white" />
+      <br/><br/>
+      <a href="https://github.com/mvhda571/DevForge"><img src="https://img.shields.io/badge/💻_Code-cdb4db?style=for-the-badge" /></a>
+    </td>
+    <td width="33%" valign="top" align="center">
       <h3>🍰 Recipe Finder</h3>
       <sub>Search for tasty recipes by ingredient or name — simple, fast and cute.</sub>
       <br/><br/>
